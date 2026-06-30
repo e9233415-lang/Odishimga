@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Для моей лучшей подруги 💖</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="petals"></div>
+<div id="hearts-background"></div>
+
+<audio id="bgMusic" loop>
+    <source src="music/music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ========================= -->
+<!-- ПРИВЕТСТВИЕ -->
+<!-- ========================= -->
+
+<section id="welcome" class="screen active">
+
+<div class="glass">
+
+<h1>🌸 Привет! 💖</h1>
+
+<p id="typingText"></p>
+
+<button id="startJourney" class="pinkButton">
+🌸 Начать путешествие
+</button>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- ПОИСК СЕРДЕЧЕК -->
+<!-- ========================= -->
+
+<section id="heartGame" class="screen">
+
+<h2>Найди все 5 волшебных сердечек ❤️</h2>
+
+<div id="heartArea">
+
+<div class="magicHeart" data-id="1">❤️</div>
+
+<div class="magicHeart" data-id="2">❤️</div>
+
+<div class="magicHeart" data-id="3">❤️</div>
+
+<div class="magicHeart" data-id="4">❤️</div>
+
+<div class="magicHeart" data-id="5">❤️</div>
+
+</div>
+
+</section>
+
+<!-- окно сообщений -->
+
+<div id="popup" class="popup">
+
+<div class="popupCard">
+
+<span id="closePopup">✖</span>
+
+<div id="popupContent"></div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- МИНИ ИГРА -->
+<!-- ========================= -->
+
+<section id="miniGame" class="screen">
+
+<h2>Последнее испытание!</h2>
+
+<p>
+Поймай 15 сердечек за 30 секунд.
+</p>
+
+<div id="score">
+❤️ 0 / 15
+</div>
+
+<div id="timer">
+30
+</div>
+
+<button id="playGame" class="pinkButton">
+Начать игру
+</button>
+
+<div id="gameArea"></div>
+
+</section>
+
+<!-- ========================= -->
+<!-- ТРИ ДВЕРИ -->
+<!-- ========================= -->
+
+<section id="doors" class="screen">
+
+<h2>Теперь выбери одну из дверей...</h2>
+
+<div class="doorContainer">
+
+<div class="door pinkDoor" id="pinkDoor">
+<span>🌸</span>
+<p>Розовая дверь</p>
+</div>
+
+<div class="door whiteDoor" id="whiteDoor">
+<span>🤍</span>
+<p>Белая дверь</p>
+</div>
+
+<div class="door goldDoor" id="goldDoor">
+<span>✨</span>
+<p>Золотая дверь</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- АЛЬБОМ -->
+<!-- ========================= -->
+
+<div id="galleryModal" class="popup">
+
+<div class="popupCard gallery">
+
+<span class="closeGallery">✖</span>
+
+<h2>Наши воспоминания ❤️</h2>
+
+<div class="galleryGrid">
+
+<img src="photos/photo1.jpg">
+
+<img src="photos/photo2.jpg">
+
+<img src="photos/photo3.jpg">
+
+<img src="photos/photo4.jpg">
+
+<img src="photos/photo5.jpg">
+
+<img src="photos/photo6.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- СООБЩЕНИЕ ИЗ БУДУЩЕГО -->
+<!-- ========================= -->
+
+<section id="future" class="screen">
+
+<div class="phone">
+
+<div class="notification">
+
+<div class="bell">🔔</div>
+
+<div>
+
+<b>Новое сообщение</b><br>
+
+<small>2036 год</small>
+
+</div>
+
+</div>
+
+<div class="futureMessage">
+
+<p id="futureTyping"></p>
+
+<button id="openGift" class="pinkButton">
+💌 Открыть последний подарок
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- ПОДАРОК -->
+<!-- ========================= -->
+
+<section id="gift" class="screen">
+
+<h2>🎁</h2>
+
+<div id="giftBox">
+
+<div class="lid"></div>
+
+<div class="box"></div>
+
+<div class="ribbon" id="ribbon"></div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- ФИНАЛ -->
+<!-- ========================= -->
+
+<section id="final" class="screen">
+
+<div class="glass finalCard">
+
+<h1>💖</h1>
+
+<p id="finalLetter">
+
+Дорогая моя подруга! 💖
+
+<br><br>
+
+Спасибо тебе за смех,
+поддержку и все наши воспоминания.
+
+<br><br>
+
+Я очень ценю нашу дружбу
+и рада, что ты есть в моей жизни.
+
+<br><br>
+
+Надеюсь, этот маленький сайт
+смог подарить тебе улыбку.
+
+<br><br>
+
+Пусть впереди нас ждёт ещё
+много счастливых моментов.
+
+<br><br>
+
+❤️ Спасибо за то, что ты есть!
+
+</p>
+
+<img
+class="finalPhoto"
+src="photos/final.jpg"
+alt="">
+
+<button
+id="hugButton"
+class="pinkButton">
+
+💗 Обнять виртуально
+
+</button>
+
+<h2 id="endingText">
+
+Конец?
+
+<br>
+
+Нет...
+
+<br><br>
+
+Это только начало
+новых воспоминаний. 🌸💖
+
+</h2>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
